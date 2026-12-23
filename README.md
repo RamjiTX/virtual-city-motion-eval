@@ -20,4 +20,13 @@ The browser script exposes `window.TallinnVehicleMotionV1`. Call `bind(vehicleRo
 
 ## Provenance and scope
 
-The source module was extracted from the existing Virtual City prototype and released with authorization under the MIT license. The example uses synthetic coordinates. The original city geometry, OSM extracts, GTFS feeds, models and company deployment files are excluded. This extraction does not implement a full traffic simulation, pedestrian decision engine or deterministic rewind.
+The source module was extracted from my own Virtual City prototype and
+published here by me under the MIT license. Virtual City is my personal
+project. I am the sole author and copyright holder and created it on my
+own time using my own equipment. No employer, client or third party holds
+rights to the code. The example uses synthetic coordinates. The original
+city geometry, OSM extracts, GTFS feeds, 3D models and my own server
+deployment files are excluded. The geodata carries its own license terms,
+and the deployment files contain infrastructure configuration and host
+details. This extraction does not implement a full traffic simulation,
+pedestrian decision engine or deterministic rewind.
